@@ -1,8 +1,8 @@
 # Sarthak Goel
 
-AI product builder · FloBiz · shipping full-stack AI products that people use daily
+Amazon → FloBiz (Founder's Office) → AI product builder · DTU '22 · shipping daily
 
-[sarthakgoel.cv](https://sarthakgoel.cv) · [LinkedIn](https://linkedin.com/in/sarthakgoel31) · [X](https://x.com/sarthakgoel31)
+[sarthakgoel.cv](https://sarthakgoel.cv) · [LinkedIn](https://linkedin.com/in/sarthak-goel31) · [X](https://x.com/AnotherSarthak)
 
 ---
 
@@ -46,8 +46,16 @@ AI product builder · FloBiz · shipping full-stack AI products that people use 
 
 ---
 
+## background
+
+Strategy & Special Projects Lead at **FloBiz** (Founder's Office). Previously **Program Manager at Amazon** — owned Ship With Amazon vertical, minimized ₹2M/week losses. Founded **UpSchool** (EdTech) in college. **BTech, Math & CS from DTU '22**.
+
+Also traded US 10Y T-Note futures, volunteered with the United Nations, and led fundraising for India Against Covid. Speak Hindi, English, Sanskrit, French — learning Spanish and Punjabi.
+
+---
+
 ## open to
 
-AI product building — freelance, contract, or collaboration. I ship fast with AI as my co-pilot. If you have an idea, I can have a working version in days.
+AI product building — freelance, contract, or collaboration. I ship fast. If you have an idea, I can have a working version in days.
 
 sarthak.goel01@gmail.com
