@@ -14,14 +14,20 @@ AI product builder · Amazon → FloBiz · DTU '22 · shipping daily
 **[Call Analyzer](https://github.com/sarthakgoel31/call-analyzer)** — Replaced ConvoZen (₹60K/month) at 94% lower cost. 22+ analysis fields per call, real-time webhook ingestion, role-specific scoring checklists.
 `Python` `FastAPI` `Grok LLM` `Cashflohero STT`
 
-**[flo-analytics-llm](https://github.com/sarthakgoel31/flo-analytics-llm)** — Production SDK: natural language → RAG schema match → SQL → Snowflake → summary. Powers multiple products at FloBiz.
-`TypeScript` `Express` `Claude API` `Gemini` `Snowflake`
+**[ToyHype](https://toyhype.vercel.app)** — COD-first e-commerce for the Indian market. Product catalog, cart, checkout, order tracking, admin dashboard, coupon system.
+`Next.js 16` `Supabase` `Razorpay` `Resend` `Vercel`
 
-**[VidText](https://github.com/sarthakgoel31/content-listener)** — Transcribe + summarize any YouTube video, Instagram reel, or Spotify podcast. Chrome extension, smart Whisper model selection, Kindle delivery.
-`Python` `Whisper` `Chrome Extension` `FastAPI`
+**[Second Brain](https://github.com/sarthakgoel31/second-brain)** — Karpathy-style LLM knowledge base. Ingest raw materials, compile into interconnected wiki across 7 domains, surface cross-domain connections automatically.
+`Python` `Markdown` `Claude Code`
 
-**[Zen Mode](https://github.com/sarthakgoel31/zen-mode)** — Meditation engine for developers. 9 nature themes with real ambient videos, 171 voice clips. Runs from the terminal.
-`Python` `HTML` `ElevenLabs`
+**[Kindle Agent](https://github.com/sarthakgoel31/kindle-agent)** — Send any document, transcript, or text to Kindle. Cleans formatting, detects headings, fixes hyphenation, converts to reflowable HTML. One command.
+`Python` `Gmail SMTP` `Calibre`
+
+**[Morning Coffee](https://github.com/sarthakgoel31/morning-coffee)** — Daily planner that aggregates Calendar, Gmail, Slack, project status, and 6E trading levels into one morning briefing. One command to know your entire day.
+`Claude Code Skill` `MCP Integrations`
+
+**[Pulse Check](https://github.com/sarthakgoel31/pulse-check)** — Cross-project status scanner. Checks git activity, flags stalled work, scans Slack DMs for colleague asks, and gives you a punch list of what needs attention.
+`Claude Code Skill` `Git` `Slack MCP`
 
 ---
 
