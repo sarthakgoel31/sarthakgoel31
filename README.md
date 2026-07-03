@@ -11,14 +11,14 @@ AI product builder · Amazon → FloBiz · DTU '22 · shipping daily
 **[Archana](https://myarchana.in)** — Pooja booking platform with photo proof. Daily Panchang, Kundli birth chart, Pashu Seva, subscriptions, auto-refund. 250+ commits, 20 migrations, live in production.
 `Next.js 15` `Supabase` `Razorpay` `Resend` `Vercel`
 
-**[Call Analyzer](https://github.com/sarthakgoel31/call-analyzer)** — Replaced ConvoZen (₹60K/month) at 94% lower cost. 22+ analysis fields per call, real-time webhook ingestion, role-specific scoring checklists.
-`Python` `FastAPI` `Grok LLM` `Cashflohero STT`
+**[VidText](https://github.com/sarthakgoel31/content-listener)** — Transcribe, summarize, and extract actionables from YouTube, Instagram reels, and Spotify podcasts. Chrome extension + CLI, with one-command Kindle delivery. Completely free — no paid APIs.
+`Python` `Whisper` `FastAPI` `Chrome Extension`
 
 **[ToyHype](https://toyhype.vercel.app)** — COD-first e-commerce for the Indian market. Product catalog, cart, checkout, order tracking, admin dashboard, coupon system.
 `Next.js 16` `Supabase` `Razorpay` `Resend` `Vercel`
 
-**[Second Brain](https://github.com/sarthakgoel31/second-brain)** — Karpathy-style LLM knowledge base. Ingest raw materials, compile into interconnected wiki across 7 domains, surface cross-domain connections automatically.
-`Python` `Markdown` `Claude Code`
+**[Site Auditor](https://github.com/sarthakgoel31/site-auditor)** — AI-powered UX audit for any website. Simulates 4 user personas across 8 UX pillars, runs Lighthouse at 3 viewports, and generates a scored HTML report with actionable fixes.
+`Python` `Playwright` `Lighthouse` `Gemini`
 
 **[Kindle Agent](https://github.com/sarthakgoel31/kindle-agent)** — Send any document, transcript, or text to Kindle. Cleans formatting, detects headings, fixes hyphenation, converts to reflowable HTML. One command.
 `Python` `Gmail SMTP` `Calibre`
